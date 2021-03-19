@@ -1,4 +1,4 @@
-Pandas DataFrame to JSON format
+Pandas DataFrame to JSON Format
 
     >>> adjson = alertdetails.reset_index().to_json(orient='records') # Convert Pandas DataFrame into json object
     >>> import json # Import JSON Module
