@@ -1,8 +1,11 @@
 Pandas DataFrame to JSON Format
 
-    # Convert Pandas DataFrame into json object
-    >>> adjson = alertdetails.reset_index().to_json(orient='records')
+    # Convert Pandas DataFrame into json object (Dict Object)
+    >>> adjson = alertdetails.reset_index().to_json(orient='index')
     
+    # Convert Pandas DataFrame into json object (List Object)
+    >>> adjson = alertdetails.reset_index().to_json(orient='records')
+
     # Import JSON Module
     >>> import json
     
