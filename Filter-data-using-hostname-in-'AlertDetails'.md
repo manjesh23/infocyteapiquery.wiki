@@ -35,3 +35,61 @@ Filter data using hostname in 'AlertDetails'
     182        moon.blrtaclab.local
     Name: hostname, dtype: object
 
+### Search for sepcific hostname:
+##### (Using `<manjesh>` as search string)
+
+    >>> alertdetails.loc[alertdetails['hostname'] == 'manjesh']['hostname']
+    1      manjesh
+    3      manjesh
+    4      manjesh
+    ...
+    ...
+    168    manjesh
+    173    manjesh
+    180    manjesh
+    Name: hostname, dtype: object
+
+### OR
+
+    >>> alertdetails[alertdetails.hostname.str.contains('manjesh',regex=True)]['hostname']
+    1              manjesh
+    3              manjesh
+    4              manjesh
+    ...
+    ...
+    105    manjesh-offline
+    ...
+    ...
+    173            manjesh
+    180            manjesh
+    Name: hostname, dtype: object
+
+### OR
+
+    >>> alertdetails[alertdetails.hostname.str.fullmatch('manjesh', case=False)]['hostname'] # Strict String Match 
+    1      manjesh
+    3      manjesh
+    4      manjesh
+    ...
+    ...
+    173            manjesh
+    180            manjesh
+    Name: hostname, dtype: object
+
+### Search for specific hostname and get corresponding filename:
+
+    >>> alertdetails.loc[alertdetails['hostname'] == 'manjesh'][['hostname','name']]
+        hostname                               name
+    1    manjesh                     calculator.exe
+    3    manjesh                           calc.exe
+    4    manjesh                     calculator.exe
+    5    manjesh             tftpd64-4.64-setup.exe
+
+### Search for specific hostname and get corresponding fileRepId:
+
+    >>> alertdetails.loc[alertdetails['hostname'] == 'manjesh'][['hostname','fileRepId']]
+        hostname                                 fileRepId
+    1    manjesh  74fe96a814c4a2c30643f453ec9b791f8c772452
+    3    manjesh  ed13af4a0a754b8daee4929134d2ff15ebe053cd
+    4    manjesh  74fe96a814c4a2c30643f453ec9b791f8c772452
+    5    manjesh  e53df45b9994f7d02b48b0e002d5e06f00535bc6
