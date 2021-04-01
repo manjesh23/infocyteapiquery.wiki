@@ -6,3 +6,5 @@ Welcome to the infocyteapiquery wiki!
 [Pandas DataFrame to JSON Format](https://github.com/manjesh23/infocyteapiquery/wiki/Pandas-DataFrame-to-JSON-Format)
 
 [Export Pandas DataFrame to Excel File](https://github.com/manjesh23/infocyteapiquery/wiki/Export-Pandas-DataFrame-to-Excel-File)
+
+[Export Pandas DataFrame to SQLite File (.db)](https://github.com/manjesh23/infocyteapiquery/wiki/Export-Pandas-DataFrame-to-SQLite-File-(.db))
