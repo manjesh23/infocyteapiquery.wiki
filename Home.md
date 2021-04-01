@@ -6,7 +6,7 @@
 
 ### Data Mining / Recursive Pulls
 
-### Export Data to various format
+### Export Data to various formats
 
 [Pandas DataFrame to JSON Format](https://github.com/manjesh23/infocyteapiquery/wiki/Pandas-DataFrame-to-JSON-Format)
 
