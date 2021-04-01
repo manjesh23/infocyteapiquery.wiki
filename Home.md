@@ -6,6 +6,8 @@
 
 ### Data Mining / Recursive Pulls
 
+[Loop Multiple API Queries](https://github.com/manjesh23/infocyteapiquery/wiki/Loop-Multiple-API-Queries)
+
 ### Export Data to various formats
 
 [Pandas DataFrame to JSON Format](https://github.com/manjesh23/infocyteapiquery/wiki/Pandas-DataFrame-to-JSON-Format)
