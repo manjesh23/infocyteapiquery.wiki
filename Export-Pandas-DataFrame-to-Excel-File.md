@@ -7,5 +7,5 @@ Replace the file name with desired one and also the sheet name.
 
 Syntax below.
 
-    >>> with pd.ExcelWriter('*<Excel_FileName>*.xlsx') as writer:
+    >>> with pd.ExcelWriter('<Excel_FileName>.xlsx') as writer:
         ...    icdata.to_excel(writer, sheet_name='Excel_SheetName')
