@@ -1,7 +1,12 @@
 # Welcome to the infocyteapiquery wiki!
 
+## Data Filtering / Manipulation
 
 [Filter Data using hostname in 'AlertDetails'](https://github.com/manjesh23/infocyteapiquery/wiki/Filter-data-using-hostname-in-'AlertDetails')
+
+## Data Mining / Recursive Pulls
+
+## Export Data to various format
 
 [Pandas DataFrame to JSON Format](https://github.com/manjesh23/infocyteapiquery/wiki/Pandas-DataFrame-to-JSON-Format)
 
