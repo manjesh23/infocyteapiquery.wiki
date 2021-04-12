@@ -1,5 +1,7 @@
 Pandas DataFrame to HTML File
 
+#### 1st method
+
     with open('Infocyte-Data.html', 'w') as html_file:
         html_file.write(icdata.to_html())
 
@@ -11,7 +13,7 @@ Syntax below.
         html_file.write(icdata.to_html())
 
 
-2nd method:
+#### 2nd method:
 
 html = icdata.to_html()
 
