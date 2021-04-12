@@ -12,7 +12,7 @@
 
 [Pandas DataFrame to JSON Format](https://github.com/manjesh23/infocyteapiquery/wiki/Pandas-DataFrame-to-JSON-Format)
 
-[Pandas DataFrame to HTML File (.db)](https://github.com/manjesh23/infocyteapiquery/wiki/Pandas-DataFrame-to-HTML-File)
+[Pandas DataFrame to HTML File](https://github.com/manjesh23/infocyteapiquery/wiki/Pandas-DataFrame-to-HTML-File)
 
 [Export Pandas DataFrame to Excel File](https://github.com/manjesh23/infocyteapiquery/wiki/Export-Pandas-DataFrame-to-Excel-File)
 
