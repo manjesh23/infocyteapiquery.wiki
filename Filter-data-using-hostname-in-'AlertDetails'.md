@@ -72,8 +72,8 @@ Filter data using hostname in 'AlertDetails'
     4      manjesh
     ...
     ...
-    173            manjesh
-    180            manjesh
+    173    manjesh
+    180    manjesh
     Name: hostname, dtype: object
 
 ### Search for specific hostname and get corresponding filename:
