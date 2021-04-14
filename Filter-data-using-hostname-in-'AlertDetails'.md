@@ -52,16 +52,16 @@ Filter data using hostname in 'AlertDetails'
 ### OR
 
     >>> alertdetails[alertdetails.hostname.str.contains('manjesh',regex=True)]['hostname']
-    1              manjesh
-    3              manjesh
-    4              manjesh
+    1      manjesh
+    3      manjesh
+    4      manjesh
     ...
     ...
     105    manjesh-offline
     ...
     ...
-    173            manjesh
-    180            manjesh
+    173    manjesh
+    180    manjesh
     Name: hostname, dtype: object
 
 ### OR
