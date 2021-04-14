@@ -9,3 +9,12 @@ Syntax below.
 
     >>> with pd.ExcelWriter('<Excel_FileName>.xlsx') as writer:
         ...    icdata.to_excel(writer, sheet_name='<Excel_SheetName>')
+
+#### Note:
+`import pandas as pd`
+
+or
+
+use the `infocyteapiquery.pd`
+
+---
