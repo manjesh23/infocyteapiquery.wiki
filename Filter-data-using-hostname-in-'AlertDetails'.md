@@ -96,7 +96,7 @@ Filter data using hostname in 'AlertDetails'
     4    manjesh  74fe96a814c4a2c30643f453ec9b791f8c772452
     5    manjesh  e53df45b9994f7d02b48b0e002d5e06f00535bc6
 
-### Search if a Alert exist using a hash and get the corresponding filename
+### Search if an Alert exist using a hash and get the corresponding filename
     >>> (alertdetails[alertdetails['sha256'] == "bff0846b3797a38d44b0ffafdbfc4f822d56e519a0da0090c443587f0fff1971"])['name']
     1    winhttp.dll
     Name: name, dtype: object
