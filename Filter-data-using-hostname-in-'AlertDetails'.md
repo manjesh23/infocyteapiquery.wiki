@@ -11,6 +11,8 @@ Filter data using hostname in 'AlertDetails'
     Loading AlertDetails
     >>>
 
+#### 'alertdetails' is a variable containing all the alert details.
+
 ### List all hostnames:
 
     >>> alertdetails['hostname']
@@ -93,3 +95,12 @@ Filter data using hostname in 'AlertDetails'
     3    manjesh  ed13af4a0a754b8daee4929134d2ff15ebe053cd
     4    manjesh  74fe96a814c4a2c30643f453ec9b791f8c772452
     5    manjesh  e53df45b9994f7d02b48b0e002d5e06f00535bc6
+
+### Search iif a Alert exist using a hash and get the corresponding filename
+    >>> (alertdetails[alertdetails['sha256'] == "bff0846b3797a38d44b0ffafdbfc4f822d56e519a0da0090c443587f0fff1971"])['name']
+    1    winhttp.dll
+    Name: name, dtype: object
+
+    >>> icans[icans['sha256'] == "bff0846b3797a38d44b0ffafdbfc4f822d56e519a0da0090c443587f0fff1971"][['name','path']]
+          name                             path
+    1  winhttp.dll  c:\windows\system32\winhttp.dll
